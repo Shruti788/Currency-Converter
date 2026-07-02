@@ -31,9 +31,8 @@ This project is built purely on client-side technologies:
 
 ### APIs Used
 
-* **Exchange Rates:** [https://open.er-api.com/](https://open.er-api.com/) (Used for the base URL `https://open.er-api.com/v6/latest/`)
-* **Flags:** [https://flagsapi.com/](https://flagsapi.com/) (Used to dynamically display flag images based on selected currency code)
-
+- **Exchange Rates API:** https://open.er-api.com/
+- **Flags API:** https://flagsapi.com/
 ---
 
 ## 🚀 Getting Started
@@ -44,7 +43,7 @@ This project is entirely client-side, meaning it runs directly in your web brows
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/currency-converter.git](https://github.com/your-username/currency-converter.git)
+    git clone https://github.com/Shruti788/Currency-Converter.git
     cd currency-converter
     ```
 
